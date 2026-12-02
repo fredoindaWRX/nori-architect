@@ -8,6 +8,8 @@ This repository is part of NORI. The CrewAI documentation below describes the up
 
 - [NORI overview](https://github.com/fredoindaWRX/nori)
 - [Nori Stream Graphics](https://github.com/fredoindaWRX/nori-stream-graphics): free animated OBS scene graphics and setup instructions.
+- [Nori Automotive](https://github.com/fredoindaWRX/nori-automotive-os-android): Android dashboard and local vehicle-data bridge (in progress).
+- [Nori Workshop on Discord](https://discord.gg/hzvbG3psG): builds, help and community.
 
 ## Upstream attribution
 
